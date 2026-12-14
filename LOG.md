@@ -22,3 +22,11 @@ Times below are UTC on 2026-12-14 rounded down to the minute and use server time
 The early numerical contrast motivated a possible failure to recognize an operation. Later label and grammar controls substantially weaken any unique cognitive interpretation. Preserve the original suggestion as a hypothesis. The direct sensor task itself requires an inference. The original shorter comparison also changed presentation and instructions. The bridge's original menu change moved both text and grammar. The second arm separates them. The initial timing estimates describe specific load conditions and are not promises.
 
 For each new entry include UTC date, hypothesis status, reason for change, protocol and data references, analysis deviations, known failures, relevant actor and next decision. Append a correction when needed instead of rewriting a prior prediction.
+
+## Subsequent exploration · 14 December 2026 UTC
+
+- Following author review, Chavarría directed attention to Shao et al. The public generator description and S1.1 overlap the original passive contrast. See PRIOR-ART.md. Preserve the original interpretation as historical.
+- 23:51 · Qwen passed the independent color-interface checks before active choices.
+- 23:52–23:53 · 416 one-step choices including deliberately selected conflicts between objectives. No confirmatory sampling.
+- 23:53–23:54 · After observing the choices, a supplied-gain intervention tested the same full stories on all 368 unique decisions. These controls cannot serve as independent confirmation.
+- Release audit · Added exact probability checks, rights boundaries, corrected priority language and a prospective identifiability test. First publication version changed to v0.2.0. The original 0.1.0 review tag remains unchanged.

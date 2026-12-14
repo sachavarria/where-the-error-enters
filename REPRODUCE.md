@@ -35,3 +35,7 @@ Every JSONL file has one header. The initial [schema and procedures](initial/REA
 ## Audit boundaries
 
 The offline audit checks exact historical file hashes, matching source IDs, answer-key regeneration, parsing, row counts, selected aggregates, relative documentation links and two independent ways of computing expected information. The historical numerical checks include 1,008 latent-state comparisons and 10,000 generated rows. The initial 256-block power calculation is conditional on independent generator draws and a fixed policy. Its 10% milestone was a proposed research decision. It was never a validated diagnostic of reasoning. The pilot Wilson intervals printed by historical scripts have no confirmatory standing. An experiment on three numerical pairs has three numerical pairs, however many times their formatting changes.
+
+## Inquiry extension
+
+Run python verify.py in inquiry/ to regenerate the experimental keys, compare both response parsers and evaluate fixed strategies and paired transitions. See [the trial dictionary and live replication instructions](inquiry/README.md). The root audit includes this test. Only model-free verification is required to inspect the release.

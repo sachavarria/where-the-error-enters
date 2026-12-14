@@ -1,0 +1,7 @@
+# Confirmatory record · empty
+
+No confirmatory experiment has been conducted. No OSF registration is claimed. Neither the historical 256-block protocol nor the new exploratory acquisition study is a registered test. Do not use the same data for hypothesis formation and confirmation.
+
+Before any confirmatory collection, finalize a target population of unseen numerical worlds and a valid response interface. Decide whether to test information gain or accuracy first. Specify the matched-pair estimand, treatment of equivalent renderings, invalids, ties, baselines, effect size of interest, power simulation, exclusions, model and template hashes, decoding, frozen analysis, stopping and replication. Use generator-level uncertainty, not independent-trial intervals over eight equivalent wordings. Disclose the already observed studies and the selection of difficult objective-conflict cases.
+
+Use [OSF Registrations](https://help.osf.io/article/330-registrations) to archive the full plan and attach or link an immutable code release with its hashes and synthetic test. Review contributors and embargo policy. Verify the completed timestamp and identifier before collecting fresh responses. Record it here with the exact commit and a dated clearance entry. The historical script's registration argument does not enforce external verification. If design changes become necessary, preserve deviations and distinguish exploratory analyses.

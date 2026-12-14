@@ -1,3 +1,5 @@
+> Historical design from v0.1.0. See [subsequent model tests](inquiry/README.md) and the [novelty correction](PRIOR-ART.md). The design below predates those observations.
+
 # Should I ask the witness again or look at the world?
 
 **Feasibility result and candidate experiment. No agent has been tested on this extension.** The initial project asks about inference from fixed evidence. This study would ask where a reader chooses to obtain evidence. Both remain meaningful even if the other cannot be measured.

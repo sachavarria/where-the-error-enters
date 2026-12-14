@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 · 2026-12-14 · First exploratory release
+
+Corrects the passive novelty assessment. Adds validation, acquisition data, supplied-gain controls, independent numerical checks, mixed licensing, archiving metadata and a separate confirmation record. Preserves the v0.1.0 tag and original data.
+
 ## 0.1.0 · 2026-12-14 · Exploratory review snapshot
 
 - Preserved the initial literature investigation, selection of research questions, analytic instrument and unexecuted confirmatory plan.

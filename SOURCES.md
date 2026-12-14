@@ -1,3 +1,5 @@
+> **Correction.** The initial review omitted Shao et al. Read the [full-text and code audit](PRIOR-ART.md) before interpreting any statement about originality.
+
 # Source audit · 14 December 2026
 
 Read alongside the [initial argument](initial/Investigation.md). The source links were checked afresh against primary publication pages, arXiv records, indexed abstracts or author copies. The table identifies the topic each can support. This is bibliographic and claim-level screening, not independent empirical replication, a complete full-text review or proof of novelty. Some publishers returned access barriers. A fallback check means the work was identified through another indexed record or copy, not that the primary URL loaded directly. Some titles are abbreviated. Treat arXiv results as provisional, including any that later appeared in proceedings.

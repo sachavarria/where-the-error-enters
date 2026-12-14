@@ -1,14 +1,18 @@
 cff-version: 1.2.0
-message: "Please cite this exploratory research package by author, title, version and commit."
+message: "Cite S.A. Chavarría, the exact version and its archived DOI when available. See LICENSE.md for component boundaries."
 type: software
 title: "Where the Error Enters: Causal Provenance, Uncertainty, and Computational Accessibility in Artificial Intelligence"
 authors:
   - family-names: "Chavarría"
     given-names: "S.A."
-version: "0.1.0"
-abstract: "An exploratory investigation of how the location of noise affects evidence aggregation, with behavioral diagnostics for local language models and a proposal for active inquiry."
+version: "0.2.0"
+repository-code: "https://github.com/sachavarria/where-the-error-enters"
+url: "https://github.com/sachavarria/where-the-error-enters/tree/v0.2.0"
+license-url: "https://github.com/sachavarria/where-the-error-enters/blob/v0.2.0/LICENSE.md"
+abstract: "Exploratory study of causal provenance and one-step information acquisition under matched world uncertainty. Includes analytic oracles, interface validation, raw observations, failures and offline checks. No confirmatory experiment has been conducted."
 keywords:
+  - Bayesian experimental design
   - causal provenance
-  - Bayesian inference
-  - information acquisition
+  - computational accessibility
+  - information gain
   - language models

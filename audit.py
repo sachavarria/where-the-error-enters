@@ -77,4 +77,5 @@ assert sum(len(log(p))-1 for p in [diag,long])==704
 for p in [*Path('.').glob('*.md'),*root.glob('*.md')]:
     for link in re.findall(r'\]\(([^)]+)\)',read(p)):
         if not link.startswith('https://'): assert (p.parent/link).exists(),(p,link)
-print('Offline audit passed. 540 initial and 704 follow-up records including partial and invalid outputs.')
+subprocess.run([sys.executable,'verify.py'],cwd='inquiry',check=True)
+print('Offline audit passed. 540 initial, 704 diagnostic and 848 inquiry records including invalids and repeats.')

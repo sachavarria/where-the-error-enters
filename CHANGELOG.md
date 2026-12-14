@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0 · 2026-12-14 · Exploratory review snapshot
+
+- Preserved the initial literature investigation, selection of research questions, analytic instrument and unexecuted confirmatory plan.
+- Included the failed numerical qualification, incomplete runs, mirror checks and post hoc simplification.
+- Added 704 exploratory follow-up responses, output-format checks and a longer-budget sensitivity analysis.
+- Derived a target-dependent acquisition reversal and evaluated competing work. No model was tested on this extension.
+- Added offline verification, provenance notes, source checks, attribution and release procedures. Removed a build path from four metadata fields and an unrelated inventory alias from the review copy.
+
+No public release, DOI, registration or confirmatory finding is claimed.

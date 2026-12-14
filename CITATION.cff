@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this exploratory research package by author, title, version and commit."
+type: software
+title: "Where the Error Enters: Causal Provenance, Uncertainty, and Computational Accessibility in Artificial Intelligence"
+authors:
+  - family-names: "Chavarría"
+    given-names: "S.A."
+version: "0.1.0"
+abstract: "An exploratory investigation of how the location of noise affects evidence aggregation, with behavioral diagnostics for local language models and a proposal for active inquiry."
+keywords:
+  - causal provenance
+  - Bayesian inference
+  - information acquisition
+  - language models

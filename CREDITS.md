@@ -1,0 +1,11 @@
+# Authorship and AI contributions
+
+**Research by S.A. Chavarría.** Chavarría initiated the investigation, defined the scientific priorities and available infrastructure, selected the direction for continued work, requested the diagnostic challenges and proposed distinguishing witness reconstruction, world inference and the choice of a new observation. The proposed release awaits the researcher's review.
+
+**OpenAI Codex** served as an AI research and programming assistant. In response to Chavarría's briefs it searched literature, synthesized and ranked candidate projects, proposed the channel exchange and controls, derived and tested the probability calculations, implemented scripts and instrument, ran local inference, analyzed logs, suggested interpretations and drafted this record. It also performed the second source and reproducibility audit. This is an additional check by an AI assistant, not independent review by another scientist. No exact historical model build is asserted. Git commit authorship identifies the project account. The review commits were assembled by Codex.
+
+**Qwen3 8B and Granite 4 Micro** were evaluated systems. Their outputs are observations, not scholarly opinions or independent reviewers. The original inventory also examined GPT-OSS and Yigüirro, which share weights. Neither contributed behavioral data. Ollama provided the local interface. No model weights are distributed.
+
+## Editorial policy
+
+Preserve each dated hypothesis, failed run and analysis choice. Label retrospective work explicitly. Add corrections by dated entries with links to the affected version. Record human decisions, model IDs, tool roles and changes in future releases. Never imply that AI assistance supplies peer review, authorship consent or evidence for a model's subjective report.

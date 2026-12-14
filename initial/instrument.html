@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the error enters</title>
+<style>
+body{margin:5vh auto;padding:0 5%;max-width:880px;background:#f9f6ed;color:#202e32;font:17px/1.55 system-ui}h1{font:clamp(38px,7vw,72px)/1 Georgia;margin:24px 0}small,legend{letter-spacing:.12em;font-size:12px;text-transform:uppercase}p{max-width:68ch}section{border-block:1px solid #c6c5b6;padding:18px 0}button,select{background:#204846;color:white;border:0;padding:12px 16px;border-radius:4px;font:inherit;cursor:pointer}label{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 0}input{accent-color:#21685d;width:clamp(110px,35vw,340px)}svg{width:100%;font:17px system-ui}output{font-weight:bold}#answer{font:30px Georgia;color:#8a3c22}#bar{height:12px;background:#b35e3e;position:relative}#fill{background:#23665a;height:100%}#bar:after{content:"";position:absolute;top:-5px;bottom:-5px;left:50%;border-left:2px solid #202e32}summary{cursor:pointer}code{overflow-wrap:anywhere}footer{margin:32px 0;font-size:14px}a{color:#1f5a54}
+</style>
+<small>01 &nbsp; / &nbsp; A probability experiment</small>
+<h1>Where the error enters</h1>
+<p>Three messages arrive. A separate instrument says B. Which letter would you choose? Exchange the accuracy of seeing with the accuracy of hearing. Watch what changes while each individual message stays equally reliable.</p>
+<section>
+<select id="mode" aria-label="Panel structure"><option value="shared">One observation, three transmissions</option><option value="separate">Three independent observations</option><option value="split">One observation, a split vote</option></select>
+<svg viewBox="0 0 640 220" role="img" aria-label="Observation and transmission paths from a hidden state to three received letters"><g id="graph"></g></svg>
+<button id="swap">Exchange the two accuracies ↔</button>
+<label>Direct sensor B <input id="foil" type="range" min="51" max="99" value="80"><output id="f"></output></label>
+</section>
+<div aria-live="polite"><p id="explain"></p><div id="bar"><div id="fill"></div></div><p id="answer"></p></div>
+<details><summary>Inspect the calculation</summary><p id="trace"></p><p>Both states begin equally likely. Every distinct error independently flips the letter. For one shared observation, sum over its two possible values. For separate observations, multiply the single-report likelihood ratios. Multiply the resulting odds by (1−f)/f for the contrary sensor, then convert odds back to probability.</p></details>
+<footer>Calculated illustration, with no model responses or visitor tracking. The bar gives the probability of A in green and B in rust. The central line marks equal odds. Path width represents fidelity above chance. <a href="Protocol.md">Methods</a></footer>
+<script>
+const el=id=>document.getElementById(id), pct=x=>(100*x).toFixed(2)+'%';
+let a=.95,b=.70;
+function draw(){
+let mode=el('mode').value, k=mode==='split'?2:3, independent=mode==='separate', f=+el('foil').value/100;
+let m=a*b+(1-a)*(1-b),u=b**k*(1-b)**(3-k),v=(1-b)**k*b**(3-k);
+let p=independent?1/(1+((1-m)/m)**(2*k-3)):(a*u+(1-a)*v)/(u+v),w=p*(1-f)/(p*(1-f)+(1-p)*f);
+let g='',line=(x,y,X,Y,r)=>g+='<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="#508077" stroke-width="'+(2+16*(r-.5))+'"/>',t=(x,y,s)=>g+='<text text-anchor="middle" fill="#203a38" x="'+x+'" y="'+y+'">'+s+'</text>';
+t(64,25,'State');t(268,25,'Hidden reading');t(550,25,'Received');
+for(let i=0;i<3;i++){let y=65+60*i,z=independent?y:125;if(independent||i===0)line(88,125,245,z,a);line(294,z,522,y,b);if(independent||i===0)t(269,z+6,'?');t(550,y+6,i<k?'A':'B')}
+t(63,131,'?');t(145,212,'See '+Math.round(a*100)+'%');t(405,212,'Transmit '+Math.round(b*100)+'%');el('graph').innerHTML=g;
+el('f').value=Math.round(f*100)+'%';el('fill').style.width=pct(w);
+el('explain').textContent='One message is '+pct(m)+' reliable. The three together give A a probability of '+pct(p)+' before the direct sensor is considered.';
+el('answer').textContent=(Math.abs(w-.5)<1e-10?'Tie':w>.5?'Choose A':'Choose B')+' · P(A) = '+pct(w);
+el('trace').textContent='a = '+a+', b = '+b+', k = '+k+', f = '+f+'. Panel odds for A = '+(p/(1-p)).toFixed(5)+'. Direct evidence multiplier = '+((1-f)/f).toFixed(5)+'. Final odds = '+(w/(1-w)).toFixed(5)+'.';
+}
+el('swap').onclick=()=>{[a,b]=[b,a];draw()};el('foil').oninput=el('mode').onchange=draw;draw()
+</script></html>

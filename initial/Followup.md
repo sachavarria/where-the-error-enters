@@ -1,0 +1,20 @@
+# What the pilot changed
+
+**Decision on 14 December 2026. Hold the proposed 256-block study.** The discovery target remains the location of error. The next experiment should establish when a reader can use an already-computed sufficient statistic. Launching the original design immediately would leave a central failure uninterpretable.
+
+## The observed dissociation
+
+Qwen chose B on 63 of 64 two-sensor comparisons and was correct on 33. When given the same paired percentage values and asked to select the larger, it chose B 32 times and got all 64 correct. The second task retained the label mapping and row order but removed the sensor story, supplied the decision rule and standardized decimal precision. It was conceived after inspecting development results. The result establishes a performance contrast on these items only. The interface can express A. A failure of ordinary magnitude comparison by itself is insufficient to explain the results.
+
+The benchmark's apparent arithmetic control was actually another inference problem. To use the two percentages, a reader must recognize that equal priors, independent symmetric errors and opposing observations permit direct comparison. **What looks like a failure to combine evidence can arise before the extra evidence is even introduced.**
+
+## Next experiment before the main protocol
+
+Use bridge.py to generate a fresh 2 × 2 × 2 experiment with two opposing sensors. All eight cells preserve the same generative assumptions, hidden state question, labels, output constraint and percentage precision. Vary explicit decision rule versus a reminder of the observations, prose versus rows, and AB versus BA answer order in both prompt and grammar. The rule manipulation adds relevant information. Its effect concerns assistance, not a unique latent faculty. The answer-order manipulation deliberately combines textual and grammar order as a robustness check. A later audit could separate those factors.
+
+Each block has two paired numerical comparisons (H and L from the main design). Withhold old seeds. A block therefore requires 16 calls. First validate on 8 exploratory blocks. For a separate preregistered test use 128 new blocks, 2,048 calls. Score a block in each cell only if BOTH answers are correct. This defeats constant-letter strategies. The primary contrast averages rule-present minus reminder scores over the four layouts and orders within each block. Report mean and a 95% whole-block bootstrap interval. With an assumed block SD .50 the normal approximation yields an 80%-power detectable difference of about .124 at two-sided .05. At the worst bounded SD 1 it is .248. Recompute using a separate pilot before freezing n. The supplied script generates a plan, with no inference or registration side effects.
+
+Inspect rule × layout interaction, answer-order changes, raw label frequencies and invalids as secondary diagnostics. If an explicit rule helps in both layouts, the problem includes access to a usable decision rule. If layout alone helps, examine extraction and role binding. If only one answer order works, treat elicitation as unresolved. If none works, test a separately budgeted reasoning interface. Never select a successful condition and present the same data as its confirmation.
+
+**Route back to the original question.** Require at least 80% valid-and-correct single comparisons in an independently qualified format and strong performance for each correct letter (proposed minimum 75%). Rebuild the main protocol using that rendering and register a new version. If the rule is necessary, state only how to compare the panel's effective reliability to the direct reading, without revealing how to compute the former. This changes the target to scaffolded inference. Keep an unassisted arm as a named secondary comparison. A surviving difference across channel swaps would then be harder to attribute to simple response collapse. If the study stays at floor, report that limit and the successful simplified comparison together.
+

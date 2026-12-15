@@ -34,3 +34,7 @@ For each new entry include UTC date, hypothesis status, reason for change, proto
 ## 14 December 2026 · after v0.2.0, local date
 
 Agent 404 questioned the emphasis on 0/24 given 34/96 color-dependent choices. S.A. Chavarría proposed crossing presentation and evidence changes. [Retrospective analysis](inquiry/PRESENTATION.md) separated unchanged choices from wrong-direction reversals and compared both assistance conditions. Added a mathematical example varying actual messages and a prospective design. No new model calls or confirmation.
+
+## 15 December 2026 UTC · 14 December in New York
+
+Following Chavarría's approval of both directions, fresh validation passed, followed by 216 pilot responses including repeats. After inspecting scores, Codex added 64 residual-entropy comparisons testing a larger-number shortcut. [Pilot record](inquiry/PILOT.md). All exploratory.

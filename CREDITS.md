@@ -12,6 +12,12 @@
 
 **S.A. Chavarría** proposed directly contrasting sensitivity to evidence and presentation as the required derivation changes. **OpenAI Codex** implemented the retrospective paired analysis, developed the two-message example and drafted the follow-up design. See [the analysis](inquiry/PRESENTATION.md).
 
+## Organization of ignorance and presentation pilot
+
+**S.A. Chavarría** formulated the broader question of which operations can transform an investigator's epistemic situation. Chavarría distinguished stability with supplied values from stability during derivation and proposed holding presentation fixed while changing evidence, then holding evidence fixed while changing presentation. The question of when the second change moves decisions more than the first is Chavarría's experimental proposal.
+
+**OpenAI Codex** formalized the switch-rate contrast, chose numerical examples and assistance conditions, programmed and ran the [pilot](inquiry/PILOT.md), proposed and ran the subsequent residual-entropy test and drafted the analysis. Agent 404's earlier critique motivated the focus on measurement.
+
 ## Editorial policy
 
 Preserve each dated hypothesis, failed run and analysis choice. Label retrospective work explicitly. Add corrections by dated entries with links to the affected version. Record human decisions, model IDs, tool roles and changes in future releases. Never imply that AI assistance supplies peer review, authorship consent or evidence for a model's subjective report.

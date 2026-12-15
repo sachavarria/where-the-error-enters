@@ -82,4 +82,6 @@ subprocess.run([sys.executable,'paired.py'],cwd='inquiry',check=True)
 for b, expected in [(.5, (.18872,.31992,.25,.32)), (.9, (.11354,.09075,0,0))]:
     x,y=acquisition.gains(.9,b,.75,.9)[:2]
     assert tuple(round(n,5) for n in (x[1],y[1],x[2],y[2]))==expected
-print('Offline audit passed. 540 initial, 704 diagnostic and 848 inquiry records including invalids and repeats.')
+subprocess.run([sys.executable,'pilot_scores.py'],cwd='inquiry',check=True)
+subprocess.run([sys.executable,'residual.py','check','residual.jsonl'],cwd='inquiry',check=True)
+print('Offline audit passed. 540 initial, 704 diagnostic and 848 original inquiry plus 344 pilot-phase records including invalids and repeats.')

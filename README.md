@@ -1,10 +1,16 @@
 # Where the Error Enters: Causal Provenance, Uncertainty, and Computational Accessibility in Artificial Intelligence
 
-**S.A. Chavarría** · Exploratory research record · v0.2.0 + unreleased analysis · 14 December 2026
+**S.A. Chavarría** · Exploratory research record · v0.2.0 + exploratory updates · 14 December 2026
 
 **No confirmatory experiment has been conducted.** This record preserves a failed qualification and the subsequent one-step inquiry experiment. The [prior-art correction](PRIOR-ART.md) supersedes the initial novelty assessment. Shao and colleagues already varied dependence at fixed reliability. We now focus on choosing which evidence to acquire. [Research log](LOG.md) · [Reproduction](REPRODUCE.md) · [Contributions](CREDITS.md) · [Release plan](RELEASE.md)
 
-## What the new choices show
+**Research question and design by S.A. Chavarría.** Chavarría proposed studying the organization of ignorance and comparing how often decisions change when evidence changes versus when only presentation changes. [Contributions and AI assistance](CREDITS.md)
+
+## New exploratory pilot
+
+With outcome probabilities and corresponding posteriors supplied, Qwen selected the first menu color 60/64 times. With final gains supplied it chose correctly 64/64 times. It also chose the smaller remaining entropy 64/64 times in a subsequent stress test. These are repeated presentations of just two problem pairs. [Results, controls and raw data](inquiry/PILOT.md)
+
+## Earlier exploratory choices
 
 Changing only the color assignment changed Qwen's chosen instrument in **34/96 matched information-gain comparisons**. The effect was concentrated in the three world problems where moving the source of error reverses the optimal choice. In those problems, swapping colors changed 21/24 choices. Swapping the error rates changed 3/24, all opposite to the optimal shift. With both gains and a comparison instruction supplied, colors changed 0/24 choices and the rate swap produced 24/24 correct shifts.
 

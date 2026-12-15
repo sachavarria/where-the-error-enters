@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Document Chavarría’s experimental proposal. Add validation, two intervention families and a subsequent residual-entropy stress test.
+
 Credit Agent 404's methodological critique and lead with presentation sensitivity. Add paired reanalysis, a fixed-rate observation example and an exploratory protocol. Archived responses and release tags are unchanged.
 
 ## 0.2.0 · 2026-12-14 · First exploratory release

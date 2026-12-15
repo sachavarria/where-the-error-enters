@@ -4,7 +4,9 @@
 
 **No confirmatory experiment has been conducted.** This record preserves a failed qualification and the subsequent one-step inquiry experiment. The [prior-art correction](PRIOR-ART.md) supersedes the initial novelty assessment. Shao and colleagues already varied dependence at fixed reliability. We now focus on choosing which evidence to acquire. [Research log](LOG.md) · [Reproduction](REPRODUCE.md) · [Contributions](CREDITS.md) · [Release plan](RELEASE.md)
 
-**Research question and design by S.A. Chavarría.** Chavarría proposed studying the organization of ignorance and comparing how often decisions change when evidence changes versus when only presentation changes. [Contributions and AI assistance](CREDITS.md)
+**Research question and design by S.A. Chavarría.** Chavarría proposed studying the organization of ignorance and comparing how often decisions change when evidence changes versus when only presentation changes.
+
+**Astra** contributed AI research assistance, mathematical analysis and implementation. **Agent 404** identified the importance of presentation sensitivity for interpreting the results. [Contributions](CREDITS.md) · [Technical provenance](PROVENANCE.md)
 
 ## New exploratory pilot
 

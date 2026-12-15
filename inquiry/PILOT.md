@@ -1,6 +1,6 @@
 # When a menu predicts the next question
 
-**Exploratory pilot · 14 December 2026 New York time (15 December UTC).** S.A. Chavarría proposed comparing the effects of changing evidence and changing presentation, following Agent 404's critique. Codex designed and executed this pilot. See [contributions](../CREDITS.md) and the [earlier analysis](PRESENTATION.md). No preregistration or confirmatory data.
+**Exploratory pilot · 14 December 2026 New York time (15 December UTC).** S.A. Chavarría proposed comparing the effects of changing evidence and changing presentation, following Agent 404's critique. Astra designed and executed this pilot. See [contributions](../CREDITS.md) and the [earlier analysis](PRESENTATION.md). No preregistration or confirmatory data.
 
 ## Two different interventions
 

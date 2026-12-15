@@ -37,4 +37,8 @@ Agent 404 questioned the emphasis on 0/24 given 34/96 color-dependent choices. S
 
 ## 15 December 2026 UTC · 14 December in New York
 
-Following Chavarría's approval of both directions, fresh validation passed, followed by 216 pilot responses including repeats. After inspecting scores, Codex added 64 residual-entropy comparisons testing a larger-number shortcut. [Pilot record](inquiry/PILOT.md). All exploratory.
+Following Chavarría's approval of both directions, fresh validation passed, followed by 216 pilot responses including repeats. After inspecting scores, Astra added 64 residual-entropy comparisons testing a larger-number shortcut. [Pilot record](inquiry/PILOT.md). All exploratory.
+
+## 14 December 2026 · New York time, after the pilot
+
+S.A. Chavarría chose Astra as the AI research credit. Updated the current narrative and separated [technical provenance](PROVENANCE.md) from contributor roles. Earlier tags retain their original wording. No scientific results changed.

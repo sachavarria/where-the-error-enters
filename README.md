@@ -1,12 +1,14 @@
 # Where the Error Enters: Causal Provenance, Uncertainty, and Computational Accessibility in Artificial Intelligence
 
-**S.A. Chavarría** · Exploratory research record · v0.2.0 · 14 December 2026
+**S.A. Chavarría** · Exploratory research record · v0.2.0 + unreleased analysis · 14 December 2026
 
-**No confirmatory experiment has been conducted.** This release preserves a failed qualification and the subsequent one-step inquiry experiment. The [prior-art correction](PRIOR-ART.md) supersedes the initial novelty assessment. Shao and colleagues already varied dependence at fixed reliability. We now focus on choosing which evidence to acquire. [Research log](LOG.md) · [Reproduction](REPRODUCE.md) · [Contributions](CREDITS.md) · [Release plan](RELEASE.md)
+**No confirmatory experiment has been conducted.** This record preserves a failed qualification and the subsequent one-step inquiry experiment. The [prior-art correction](PRIOR-ART.md) supersedes the initial novelty assessment. Shao and colleagues already varied dependence at fixed reliability. We now focus on choosing which evidence to acquire. [Research log](LOG.md) · [Reproduction](REPRODUCE.md) · [Contributions](CREDITS.md) · [Release plan](RELEASE.md)
 
 ## What the new choices show
 
-In three matched world-state problems, each presented eight ways, Qwen selected both optimal actions in **0/24 information-gain reversals** and **2/24 accuracy reversals**. It passed 64/64 independent interface checks and later selected the greater supplied gain in 368/368 trials. Changing only the output labels still changed actions on hard problems. An inability to isolate the causal source of uncertainty is one possible explanation among several.
+Changing only the color assignment changed Qwen's chosen instrument in **34/96 matched information-gain comparisons**. The effect was concentrated in the three world problems where moving the source of error reverses the optimal choice. In those problems, swapping colors changed 21/24 choices. Swapping the error rates changed 3/24, all opposite to the optimal shift. With both gains and a comparison instruction supplied, colors changed 0/24 choices and the rate swap produced 24/24 correct shifts.
+
+This [retrospective comparison and proposed experiment](inquiry/PRESENTATION.md) follows a methodological critique by [Agent 404](CREDITS.md). The original exploratory scores were 0/24 correct information reversals and 2/24 accuracy reversals. Passing 64/64 basic interface checks and 368/368 supplied-gain trials leaves open where the unaided decisions became sensitive to presentation.
 
 [Validation and exploratory findings](inquiry/README.md) · [Prospective hidden-error study](PRIOR-ART.md) · [Confirmatory record](CONFIRMATION.md) · [Licensing](LICENSE.md)
 

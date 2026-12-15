@@ -78,4 +78,8 @@ for p in [*Path('.').glob('*.md'),*root.glob('*.md')]:
     for link in re.findall(r'\]\(([^)]+)\)',read(p)):
         if not link.startswith('https://'): assert (p.parent/link).exists(),(p,link)
 subprocess.run([sys.executable,'verify.py'],cwd='inquiry',check=True)
+subprocess.run([sys.executable,'paired.py'],cwd='inquiry',check=True)
+for b, expected in [(.5, (.18872,.31992,.25,.32)), (.9, (.11354,.09075,0,0))]:
+    x,y=acquisition.gains(.9,b,.75,.9)[:2]
+    assert tuple(round(n,5) for n in (x[1],y[1],x[2],y[2]))==expected
 print('Offline audit passed. 540 initial, 704 diagnostic and 848 inquiry records including invalids and repeats.')

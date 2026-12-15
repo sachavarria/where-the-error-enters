@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Credit Agent 404's methodological critique and lead with presentation sensitivity. Add paired reanalysis, a fixed-rate observation example and an exploratory protocol. Archived responses and release tags are unchanged.
+
 ## 0.2.0 · 2026-12-14 · First exploratory release
 
 Corrects the passive novelty assessment. Adds validation, acquisition data, supplied-gain controls, independent numerical checks, mixed licensing, archiving metadata and a separate confirmation record. Preserves the v0.1.0 tag and original data.

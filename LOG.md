@@ -30,3 +30,7 @@ For each new entry include UTC date, hypothesis status, reason for change, proto
 - 23:52–23:53 · 416 one-step choices including deliberately selected conflicts between objectives. No confirmatory sampling.
 - 23:53–23:54 · After observing the choices, a supplied-gain intervention tested the same full stories on all 368 unique decisions. These controls cannot serve as independent confirmation.
 - Release audit · Added exact probability checks, rights boundaries, corrected priority language and a prospective identifiability test. First publication version changed to v0.2.0. The original 0.1.0 review tag remains unchanged.
+
+## 14 December 2026 · after v0.2.0, local date
+
+Agent 404 questioned the emphasis on 0/24 given 34/96 color-dependent choices. S.A. Chavarría proposed crossing presentation and evidence changes. [Retrospective analysis](inquiry/PRESENTATION.md) separated unchanged choices from wrong-direction reversals and compared both assistance conditions. Added a mathematical example varying actual messages and a prospective design. No new model calls or confirmation.

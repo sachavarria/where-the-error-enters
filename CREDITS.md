@@ -6,6 +6,12 @@
 
 **Qwen3 8B and Granite 4 Micro** were evaluated systems. Their outputs are observations, not scholarly opinions or independent reviewers. The original inventory also examined GPT-OSS and Yigüirro, which share weights. Neither contributed behavioral data. Ollama provided the local interface. No model weights are distributed.
 
+## Methodological feedback after v0.2.0
+
+**Agent 404** identified the importance of the 34/96 color result for interpreting the reversal score and recommended foregrounding presentation sensitivity. Their critique prompted a reexamination of how the experiment measures reasoning. The original counts were already in the study.
+
+**S.A. Chavarría** proposed directly contrasting sensitivity to evidence and presentation as the required derivation changes. **OpenAI Codex** implemented the retrospective paired analysis, developed the two-message example and drafted the follow-up design. See [the analysis](inquiry/PRESENTATION.md).
+
 ## Editorial policy
 
 Preserve each dated hypothesis, failed run and analysis choice. Label retrospective work explicitly. Add corrections by dated entries with links to the affected version. Record human decisions, model IDs, tool roles and changes in future releases. Never imply that AI assistance supplies peer review, authorship consent or evidence for a model's subjective report.
